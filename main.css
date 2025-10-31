@@ -1,0 +1,389 @@
+    /* кароче я пытался сократить как мог только сократить абсолютно везде не 200-300 строк канеш но всяко лучше 800+, но зае###ся конкретно :/ */
+    
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    @font-face {
+        font-family: 'Roboto';
+        src: url(Assets/font/Roboto-VariableFont_wdth\,wght.ttf);
+    }
+
+    body {
+        color: #004449;
+        font-family: 'Roboto' , sans-serif;
+    }
+
+    header {
+        width: 100%;
+        height: 104px;
+        background-color: #004449;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    nav {
+        width: 70%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+    .login {
+        background-color: #004449;
+    }
+
+    nav p {
+        font-size: 16px;
+        font-weight: 400;
+        color:#D7FFC2;
+    }
+
+    section1 {
+        background-color: #004449;
+        width: 100%;
+        height: 1375px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    section1 h1 {
+        font-size: 80px;
+        color: #FFAC7F;
+        font-weight: 400;
+    }
+
+    section1 h1:first-line { 
+        color: white; 
+    }
+
+    section1 p {
+        margin: 25px 0;
+        font-size: 32px;
+        color: white;
+    }
+
+    section1 p3 {
+        font-size: 32px;
+        color: white;
+    }
+
+    section1 button {
+        border-radius: 30px;
+        border: none;
+        width: 338px;
+        height: 56px;
+        background-color: #0BFF80;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+
+    .section1_niz {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .section1_niz p {
+        font-size: 18px;
+        width: 400;
+    }
+
+    .Images {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        width: 90%;
+    }
+
+    section2 {
+        background-image: url(img/fon_gori.png);
+        width: 100%;
+        height: 1375px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .Section_sakolet {
+        background-color: #FFFEF0;
+        border-radius: 7px;
+        width: 357px;
+        height: 184px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 20px;
+        margin: 0 auto;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    h2 { 
+        font-size: 24px;     
+        font-weight: 400;
+    }
+
+    h1 { 
+        font-size: 48px;     
+        font-weight: 400;
+    }
+
+    .Section_sakolet p {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    td {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .p1 {
+        line-height: 1.5;
+        font-size: 11px;
+    }
+
+    .gone { 
+        color: #007A83; margin-left: 10px;
+    }
+
+    .h1_gone {
+        display: flex;
+    }
+
+    .BGG {
+        background-color: #D7FFC2;
+        width: 765px;
+        height: 370px;
+        border-radius: 8px;
+        text-align: center;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+
+    button {
+        color: white;
+        background-color: #483CFF;
+        border-radius: 800px;
+        width: 140px;
+        height: 100px;
+        border: none;
+        line-height: 1.5;
+    }
+
+    .above {
+    text-align: center;
+    }
+
+    table {
+        width: 100%;
+        text-align: center;
+    }
+
+    section3 {
+        width: 100%;
+        height: 894px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    section3 h2 {
+        font-size: 25px;
+        white-space: nowrap;
+    }
+
+    .Kartinochki {
+        margin-top: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        text-align: center;
+    }
+
+    span {
+        background-color: #D7FFC2;
+        margin: 10px;
+    }
+
+    section3 button {
+        background-color: #004449;
+        border-radius: 40px;
+        border: none;
+        width: 48px;
+        height: 48px;
+    }
+
+    .section3_1 {
+        height: 297px;
+        width: 226px;
+    }
+
+    .section3_2 {
+        height: 324px;
+        width: 246px;
+    }
+
+    .ssection3_3 {
+        height: 356px;
+        width: 270px;
+    }
+
+    .section3_4 {
+        height: 324px;
+        width: 246px;
+    }
+
+    .section3_5 {
+        height: 297px;
+        width: 226px;
+    }
+
+    .S3_I {
+        margin: 10px;
+    }
+
+    section4 {
+        background-image: url(img/more.jpg);
+        width: 100%;
+        height: 1000px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    section4 h1 {
+        font-size: 64px;
+    }
+
+    .S4_Text {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .S4_Text div {
+        width: 326px;
+        height: 365px;
+        background-color: white;
+        margin: 0 10px;
+        padding: 30px;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    .Loved_million {
+        text-align: center;
+        margin-bottom: 100px;
+    }
+
+    section5 {
+        width: 100%;
+        height: 664px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .S5_Text .KOTEEEK {
+        position: absolute;
+        width: 100%;
+        height: 644px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        margin-right: 750px;
+        margin-top: 76px;
+    }
+
+    .S5_Text {
+        width: 944px;
+        height: 388px;
+        background-color: #BAEBFF;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    footer {
+        width: 100%;
+        background-color: #004449;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: space-between;
+    }
+
+    footer p{
+        color: white;
+    
+    }
+
+    .Mnogo_info {
+        padding: 50px 25px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        line-height: 3;
+    }
+
+    footer .Support {
+        padding: 50px 25px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        line-height: 3;
+    }
+
+    .Niz_style {
+        padding: 50px 25px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        line-height: 3;
+    }
+
+    .Support_photo {
+        margin-top: 150px;
+    }
+
+    .Terms {
+        background-color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        height: 87px;
+        padding: 0;
+    }
+
+    .Terms h2 {
+        font-size: 14px;
+    }
